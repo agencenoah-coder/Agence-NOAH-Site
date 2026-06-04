@@ -1,16 +1,1 @@
-[build]
-  command = "npm run build"
-  functions = "netlify/functions"
-  publish = "dist"
-
-[dev]
-  command = "npm run dev"
-  port = 3000
-
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
-
-[context.production.environment]
-  NODE_VERSION = "18"
+[build]\n  command = \"npm run build\"\n  functions = \"netlify/functions\"\n  publish = \"dist\"\n\n[dev]\n  command = \"npm run dev\"\n  port = 3000\n\n[[redirects]]\n  from = \"/*\"\n  to = \"/index.html\"\n  status = 200\n\n[context.production.environment]\n  NODE_VERSION = \"18\"\n  ANTHROPIC_API_KEY = \"\"\n  AIRTEL_MONEY_MERCHANT_NUMBER = \"077211897\"\n  CONTACT_EMAIL = \"agencenoah@gmail.com\"
